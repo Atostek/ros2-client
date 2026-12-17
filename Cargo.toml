@@ -138,7 +138,7 @@ chrono = { version = ">=0.4.35" } # actions need timestamps (0.4.31+ APIs)
 
 nom = {version = "8.0.0", features = ["alloc"] } # for msggen
 clap = "4.4.3" # for msggen
-itertools = "0.15.0" # for msggen
+itertools = "0.16.0" # for msggen
 widestring = "1.0" # msggen
 tracing = "0.1.41"
 
